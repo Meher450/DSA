@@ -15,6 +15,7 @@
 | [0567-permutation-in-string](https://github.com/Meher450/DSA/tree/main/0567-permutation-in-string/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Meher450/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Meher450/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/Meher450/DSA/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -25,6 +26,7 @@
 | [0567-permutation-in-string](https://github.com/Meher450/DSA/tree/main/0567-permutation-in-string/) | Medium |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Meher450/DSA/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Meher450/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/Meher450/DSA/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
