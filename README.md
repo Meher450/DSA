@@ -95,6 +95,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Meher450/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/Meher450/DSA/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/Meher450/DSA/tree/main/3693-climbing-stairs-ii/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Meher450/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Meher450/DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -104,6 +105,7 @@
 | [0204-count-primes](https://github.com/Meher450/DSA/tree/main/0204-count-primes/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Meher450/DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Meher450/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Meher450/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Meher450/DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Meher450/DSA/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 ## Enumeration
@@ -155,6 +157,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Meher450/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Meher450/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2747-count-zero-request-servers](https://github.com/Meher450/DSA/tree/main/2747-count-zero-request-servers/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Meher450/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -224,5 +227,6 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Meher450/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Meher450/DSA/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 <!---LeetCode Topics End-->
