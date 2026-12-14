@@ -24,6 +24,7 @@
 | [0344-reverse-string](https://github.com/Meher450/DSA/tree/main/0344-reverse-string/) | Easy |
 | [0443-string-compression](https://github.com/Meher450/DSA/tree/main/0443-string-compression/) | Medium |
 | [0567-permutation-in-string](https://github.com/Meher450/DSA/tree/main/0567-permutation-in-string/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/Meher450/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Meher450/DSA/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Meher450/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/Meher450/DSA/tree/main/3983-subsequence-after-one-replacement/) | Medium |
