@@ -93,6 +93,7 @@
 | [1882-process-tasks-using-servers](https://github.com/Meher450/DSA/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Meher450/DSA/tree/main/1929-concatenation-of-array/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/Meher450/DSA/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Meher450/DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/Meher450/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/Meher450/DSA/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/Meher450/DSA/tree/main/3693-climbing-stairs-ii/) | Medium |
@@ -137,6 +138,7 @@
 | [0074-search-a-2d-matrix](https://github.com/Meher450/DSA/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Meher450/DSA/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Meher450/DSA/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Meher450/DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -179,6 +181,7 @@
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Meher450/DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0300-longest-increasing-subsequence](https://github.com/Meher450/DSA/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Meher450/DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/Meher450/DSA/tree/main/3693-climbing-stairs-ii/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
